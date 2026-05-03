@@ -1,0 +1,2 @@
+entity,precision,recall,f1,support
+DISEASE,0.800026321306199,0.875,0.835791308745951,944.0

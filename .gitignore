@@ -1,0 +1,32 @@
+.DS_Store
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Model and experiment caches
+.cache/
+wandb/
+runs/
+checkpoints/
+outputs/
